@@ -1,0 +1,38 @@
+package test;
+
+import member.Member;
+
+/*
+문제)
+1. 데이터를 저장할 때 발생하는 예외를 확인하고, 예외를 처리하시오.
+2. 데이터를 출력할 때 발생하는 예외를 확인하고, 예외를 처리하시오.
+3. 예외의 발생유무와 상관없이 members에 저장된 정확한 회원수를 출력하시오.
+*/
+
+public class ExceptionTest08 {
+	public static void main(String[] args) {
+		Member[] members = new Member[6];
+		String[] nos = {"123456", "123457", "123458", "123459", "123460"};
+		String[] names = {"이익준", "김준완", "채송화", "양석형", "안정원"};
+		
+		// 1. 인스턴스 배열에 데이터 저장
+		// java.lang.ArrayIndexOutOfBoundsException: Index 5 out of bounds for length 5
+		for(int i=0; i<members.length; i++) {
+			try {
+			members[i] = new Member(nos[i], names[i]);
+			} catch(Exception e) {
+				System.err.println(e.getMessage());
+			}
+		}
+		
+		// 2. 인스턴스 배열의 데이터 출력
+		// 
+		for(Member m : members) {
+			try {
+			System.out.println(m.toString());
+			} catch(Exception e) {
+				System.err.println(e.getMessage());
+			}
+		}
+	}
+}

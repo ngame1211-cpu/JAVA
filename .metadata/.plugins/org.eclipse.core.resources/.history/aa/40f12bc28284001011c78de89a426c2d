@@ -1,0 +1,15 @@
+import java.util.TreeSet;
+
+public class TreeSetTest02 {
+	public static void main(String[] args) {
+		TreeSet<String> set = new TreeSet<String>();
+		
+		// 1. 데이터 추가
+		set.add("이익준");
+		set.add("김준완");
+		set.add("채송화");
+		set.add("장겨울");
+		set.add("안정원");
+		System.out.println(set);
+	}
+}

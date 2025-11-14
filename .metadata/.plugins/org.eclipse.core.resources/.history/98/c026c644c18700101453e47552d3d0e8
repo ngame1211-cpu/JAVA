@@ -1,0 +1,21 @@
+
+// 메서드 사용에서 예외 발생과 예외 던지기
+// 1. 예외가 발생한 메서드에서 예외 처리
+
+public class ExceptionTest06 {
+	public static void main(String[] args) {
+		method1();
+	}
+	
+	public static void method1() {
+		method2();
+	}
+	
+	public static void method2() {
+		try {
+		throw new Exception("method2에서 예외 발생");
+		} catch(Exception e) {
+			System.err.println(e.getMessage());
+		}
+	}
+}

@@ -1,0 +1,14 @@
+import java.util.HashSet;
+import java.util.TreeSet;
+
+public class TreeSetTest03 {
+	public static void main(String[] args) {
+		HashSet<Integer> set1 = new HashSet<Integer>();
+		TreeSet<Integer> set2 = new TreeSet<Integer>();
+		
+		// 로또번호: 1 ~ 45 까지의 난수로 생성
+		System.out.println("◆ HashSet으로 로또번호 6개를 생성");
+		
+		
+	}
+}

@@ -1,0 +1,29 @@
+import java.util.HashSet;
+
+public class HashSetTest02 {
+	public static void main(String[] args) {
+		// 1. 해시셋 생성
+		HashSet<String> set = new HashSet<String>();
+		
+		// 2. 데이터 추가
+		String[] names = {"이익준", "김준완", "채송화", "양석형", "안정원"};
+		for(String n : names) {
+			set.add(n);
+		}
+		System.out.println(set);
+		System.out.println("크기: " + set.size());
+		System.out.println("-------");
+		
+		// 3. 중복 데이터 추가 -> 중복을 허용하지 않음
+		set.add("채송화");
+		System.out.println(set);
+		System.out.println("크기: " + set.size());
+		System.out.println("-------");
+		
+		// 4. 중복되지 않는 데이터 추가
+		set.add("장겨울");
+		System.out.println(set);
+		System.out.println("크기: " + set.size());
+		System.out.println("-------");
+ 	}
+}

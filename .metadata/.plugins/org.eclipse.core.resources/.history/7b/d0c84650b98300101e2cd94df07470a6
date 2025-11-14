@@ -1,0 +1,21 @@
+import java.util.LinkedList;
+
+public class LinkedListTest01 {
+	public static void main(String[] args) {
+		LinkedList<String> list = new LinkedList<String>();
+		
+		// 1. 데이터 추가 - 순차적 추가
+		list.add("이익준");
+		list.add("김준완");
+		list.add("양석형");
+		list.add("안정원");
+		list.add("채송화");
+		System.out.println(list);
+		
+		// 2. 데이터 추가 - 비순차적 추가
+		// 안정원 다음에 장겨울 추가
+		list.add(4, "장겨울");
+		System.out.println(list);
+		
+	}
+}

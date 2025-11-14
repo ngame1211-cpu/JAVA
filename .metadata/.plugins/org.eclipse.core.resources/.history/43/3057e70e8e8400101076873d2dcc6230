@@ -1,0 +1,18 @@
+import java.util.TreeSet;
+
+public class TreeSetTest04 {
+	public static void main(String[] args) {
+		TreeSet<Integer> set = new TreeSet<Integer>();
+		
+		// 1. 데이터 추가
+		set.add(82);
+		set.add(63);
+		set.add(58);
+		set.add(97);
+		set.add(76);
+		System.out.println(set);
+		
+		System.out.println("최저점수: " + set.first());
+		System.out.println("최고점수: " + set.last());
+	}
+}

@@ -1,0 +1,31 @@
+package test;
+
+public class Student {
+	private int sno;     // 학생번호
+	private String name; // 학생이름
+	
+	public Student(int sno, String name) {
+		this.sno = sno;
+		this.name = name;
+	}
+	
+	public void setSno(int sno) {
+		this.sno = sno;
+	}
+	
+	public void setName(String name) {
+		this.name = name;
+	}
+	
+	public int getSno() {
+		return sno;
+	}
+	
+	public String getName() {
+		return name;
+	}
+	
+	public String toString() {
+		return String.format("%d(%s)", sno, name);
+	}
+}

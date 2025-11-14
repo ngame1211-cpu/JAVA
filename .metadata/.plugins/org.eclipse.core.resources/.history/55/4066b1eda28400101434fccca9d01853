@@ -1,0 +1,34 @@
+package fruit;
+
+public class Fruit {
+	private String name; // 과일 이름
+	private int price;   // 과일 가격
+	private int volume;  // 과깅 수량
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	// toString()
+	public String toString() {
+		return String.format("%s(%5d, %3d)", name, price, volume);
+	}
+	
+	// print()
+	public void print() {
+		System.out.println("과일 이름: " + name);
+		System.out.println("과일 가격: " + price);
+		System.out.println("과일 수량: " + volume);
+	}
+}

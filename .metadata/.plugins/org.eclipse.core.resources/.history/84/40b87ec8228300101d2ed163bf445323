@@ -1,0 +1,90 @@
+import java.util.ArrayList;
+import java.util.Arrays;
+
+/*
+문제)
+- 대량의 데이터가 있다는 가정하에 문제를 해결하시오.
+1. ArrayList인 list를 생성하고, 배열 scores의 모든 값을 저장하시오.
+2. 리스트에서 60점 미만인 데이터를 모두 삭제하시오
+3. 리스트에서 100점인 데이터를 모두 삭제하시오.
+4. 리스트의 총점과 평균을 구하시오
+5. 리스트의 최고점수와 최저점수를 구하시오.
+6. 3가지의 for문으로 출력하시오
+*/
+
+public class ArrayListTest02 {
+	public static void main(String[] args) {
+		int[] scores = {95, 88, 75, 63, 52, 100, 100, 77, 47, 48, 93, 91, 100};
+		int tot = 0, max = 0, min = 0;
+		double avg = 0.0;
+		
+		// 1. 생성 및 추가 
+		ArrayList<Integer> list = new ArrayList<Integer>();
+		/*
+		for(int i : scores) {
+			list.add(i);
+		}
+		*/
+		// 람다식(lambda)
+		Arrays.stream(scores).forEach(i -> list.add(i));
+		System.out.println(list);
+		
+		// 2. 60점미만 데이터 삭제
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		/*
+		// 2. 60점미만 데이터 삭제
+		//list.remove(list)
+		
+		
+		System.out.println(list);
+		
+		
+		// 3. 100점 모두 삭제
+		for(int i=0; i<list.size(); i++) {
+			System.out.println(list.remove(100));
+		}
+		
+		
+			
+		//list.remove(list.indexOf(100));
+		//System.out.println(list);
+		
+		// 4. 총점과 평균 계산
+		for(int i=0; i<list.length; i++) {
+			
+		}
+		
+		
+		// 6-1 기본 for문
+		for(int i=0; i<list.size(); i++) {
+			System.out.println(list.get(i));
+		}
+		System.out.println("-------");
+		
+		// 6-2 for - in 문
+		for(Integer i : list) {
+			System.out.println(i);
+		}
+		System.out.println("-------");
+		
+		// 6-3 forEach()문 
+		list.forEach(i -> System.out.println(i));
+		*/
+	}
+}

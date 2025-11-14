@@ -1,0 +1,16 @@
+import java.util.Properties;
+
+public class PropertiesTest01 {
+	public static void main(String[] args) {
+		// 프로퍼티즈 생성
+		Properties prop = new Properties();
+		
+		// 데이터 추가
+		prop.setProperty("김동백", "사장");
+		prop.setProperty("황용식", "경찰");
+		prop.setProperty("노규태", "안경사");
+		prop.setProperty("제시카", "모델");
+		prop.setProperty("김종렬", "야구선수");
+		System.out.println(prop);
+	}
+}

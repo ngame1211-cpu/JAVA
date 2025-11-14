@@ -1,0 +1,20 @@
+package test;
+
+import java.util.HashSet;
+
+import member.Member;
+
+public class HashSetTest03 {
+	public static void main(String[] args) {
+		// 1. 해시셋 생성
+		HashSet<Member> set = new HashSet<Member>();
+		
+		// 2. 데이터 추가
+		set.add(new Member("이익준", 42));
+		set.add(new Member("이익준", 42));
+		set.add(new Member("이익준", 42));
+		set.add(new Member("이익준", 42));
+		set.add(new Member("이익준", 42));
+		System.out.println(set);
+	}
+}

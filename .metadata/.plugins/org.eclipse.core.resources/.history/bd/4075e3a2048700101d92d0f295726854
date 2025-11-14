@@ -1,0 +1,21 @@
+import java.util.Map.Entry;
+import java.util.TreeMap;
+
+public class TreeMapTest03 {
+	public static void main(String[] args) {
+		// 1. 키는 학생이름, 값은 점수를 저장하는 HashMap인 map을 생성하시오
+		TreeMap<Integer, String> map = new TreeMap<Integer, String>();
+		
+		// 2. 맵에 5명의 학생 데이터를 저장하시오.
+		map.put(87, "이익준");
+		map.put(98, "김준완");
+		map.put(75, "채송화");
+		map.put(95, "양석형");
+		map.put(80, "안정원");
+		System.out.println(map);
+		System.out.println("크기: " + map.size());
+		
+		Entry<Integer, String> entry = map.firstEntry();
+		System.out.printf("가장 낮은 점수: %d(%s)\n", entry.getKey(), entry.getValue());
+	}
+}

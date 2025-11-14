@@ -1,0 +1,27 @@
+import java.util.HashSet;
+
+public class HashSetTest01 {
+	public static void main(String[] args) {
+		// 1. 해시셋 생성
+		HashSet<Integer> set = new HashSet<Integer>();
+		
+		// 2. 데이터 추가 -> 순서가 없음
+		set.add(66);
+		set.add(75);
+		set.add(57);
+		set.add(96);
+		set.add(45);
+		System.out.println(set);
+		System.out.println("크기: " + set.size());
+		
+		// 3. 중복 데이터 추가 -> 중복 데이터를 허용하지 않음
+		set.add(57);
+		System.out.println(set);
+		System.out.println("크기: " + set.size());
+		
+		// 4. 중복되지 않은 데이터 추가
+		set.add(83);
+		System.out.println(set);
+		System.out.println("크기: " + set.size());
+	}
+}

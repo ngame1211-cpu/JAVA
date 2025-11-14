@@ -1,0 +1,28 @@
+// 예외 처리 방법
+
+public class ExceptionTest02 {
+	public static void main(String[] args) {
+		// 1. java.lang.ArithmeticException: / by zero 
+		int a = 10, b = 0, c = 0;
+		
+		try {
+			c = a / b; // 예외 발생 시점
+		} catch(ArithmeticException e) {
+			e.printStackTrace();
+		}
+		System.out.println(c);
+		
+		// 2. java.lang.ArrayIndexOutOfBoundsException: Index 5 out of bounds for length 5
+		/*
+		int[] arr = {10, 20, 30, 40, 50};
+		int tot = 0;
+		
+		for(int i=0; i<=arr.length; i++) {
+			tot += arr[i]; // 예외 발생 지점
+		}
+		System.out.println("총점: " + tot);
+		*/
+		
+		System.out.println("정상적인 종료를 하였습니다...");
+	}
+}

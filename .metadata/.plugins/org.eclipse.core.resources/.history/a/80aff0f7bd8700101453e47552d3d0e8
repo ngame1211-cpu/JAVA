@@ -1,0 +1,28 @@
+
+/*
+문제)
+1. scores 배열을 사용하여 학생들의 총점과 평균을 구하시오.
+2. 예외가 발생할 때, 예외를 밝히고, 예외를 제외하고 정상적으로 종료되도록 하시오.
+3. 예외의 발생유무와 상관없이 총점과 평균을 구할 수 있도록 하시오.
+*/
+public class ExceptionTest04 {
+	public static void main(String[] args) {
+		String[] scores = {"95", "87", "55.5", "66", "77", "83"};
+		int tot = 0;
+		int avg = 0;
+		
+		try {
+			for(int i=0; i<=scores.length; i++) {
+				System.out.println("[" + i + "] = " + scores[i]);
+				tot += Integer.parseInt(scores[i]);
+				}
+		} catch(ArrayIndexOutOfBoundsException e) {
+			e.printStackTrace();
+		} finally {
+		System.out.println("총점: " + tot);
+		}
+		
+		
+		System.out.println("프로그램이 정상적으로 종료되었습니다.");
+	}
+}

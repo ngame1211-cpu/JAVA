@@ -1,0 +1,40 @@
+
+// 발생한 예외 처리
+public class ExceptionTest07 {
+	public static void main(String[] args) throws Exception {
+		method1();
+		
+		// 3번 방법
+		/*
+		try {
+			method1();
+		} catch(Exception e) {
+			System.err.println(e.getMessage());
+		}
+		*/
+	}
+	
+	public static void method1() throws Exception {
+		method2();
+		
+		// 2번 방법
+		/*
+		try {
+		method2();
+		} catch(Exception e) {
+			System.err.println(e.getMessage());
+		}
+		*/
+	}
+	
+	// 예외가 발생한 메서드
+	public static void method2() throws Exception {
+		try {
+			throw new Exception("method2에서 예외 발생");
+		} catch(Exception e) {
+			System.out.println("m");
+			// 예외처리 후에 발생한 예외를 다시 던짐
+			throw e;
+		}
+	}
+}

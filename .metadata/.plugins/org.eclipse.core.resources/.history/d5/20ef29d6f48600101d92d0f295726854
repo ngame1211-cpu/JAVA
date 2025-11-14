@@ -1,0 +1,34 @@
+import java.util.HashMap;
+import java.util.Scanner;
+
+/*
+문제)
+1. 키는 한글단어, 값은 키에 대한 영어 단어를 저장하는 HashMap인 map을 생성하시오
+2. 맵에 동물 단어 10개를 저장하시오.
+3. 키보드로 동물 단어를 한글로 입력하면, 영어로 알려주는 사전 프로그램을 작성하시오.
+4. 그만할 때까지 계속 반복되도록 프로그래밍하시오.
+
+*/
+
+public class HashMapTest05 {
+	public static void main(String[] args) {
+		// 1. 해시맵 생성 - key: 한글 단어, value: 영어 단어
+		HashMap<String, String> dict = new HashMap<String, String>();
+		
+	    dict.put("고양이", "Cat");
+	    dict.put("개", "Dog");
+	    dict.put("새", "Bird");
+	    dict.put("개구리", "Frog");
+	    dict.put("곰", "Bear");
+	    dict.put("코끼리", "Elephant");
+	    dict.put("원숭이", "Monkey");
+	    dict.put("토끼", "Rabbit");
+	    dict.put("호랑이", "Tiger");
+	    dict.put("사자", "Lion");
+	    System.out.println(dict);
+	    
+	    Scanner sc = new Scanner(System.in);
+	    System.out.println("동물을 입력하시오: ");
+	    
+	}
+}

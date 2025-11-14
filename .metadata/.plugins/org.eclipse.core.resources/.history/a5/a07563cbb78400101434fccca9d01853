@@ -1,0 +1,17 @@
+/*
+문제)
+1. 키는 이름, 값을 나이를 쌍으로 저장하는 HashMap인 map을 생성하시오.
+2. 맵에 회원 데이터를 
+ 
+ 
+ 
+ 
+ 
+*/
+
+
+public class HashMapTest02 {
+	public static void main(String[] args) {
+		
+	}
+}

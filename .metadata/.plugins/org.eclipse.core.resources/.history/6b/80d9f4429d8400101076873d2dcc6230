@@ -1,0 +1,19 @@
+import java.util.Arrays;
+import java.util.TreeSet;
+
+public class TreeSetTest06 {
+	public static void main(String[] args) {
+		TreeSet<String> set = new TreeSet<String>();
+		
+		// 데이터 추가
+		String[] str = {"abc", "alien", "bat", "car", "car", "disco", "dance", "dZZZZ", "dzzzz",
+				"elephant", "elevator", "fan", "flower", "d", "a",
+				"바다", "하늘", "나무", "강",
+				"?", "!", "*", "#",
+		};
+		
+		// 데이터 추가
+		Arrays.stream(str).forEach(i -> set.add(i));
+		System.out.println(set);
+	}
+}

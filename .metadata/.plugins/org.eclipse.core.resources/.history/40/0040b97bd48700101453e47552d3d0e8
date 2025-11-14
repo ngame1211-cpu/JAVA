@@ -1,0 +1,9 @@
+package exception;
+
+public class MinusDepositException extends Exception {
+	private static final long serialversionUID = 1L;
+	
+	public MinusDepositException(String msg) {
+		super(msg)
+	}
+}

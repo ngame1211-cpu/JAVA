@@ -1,0 +1,46 @@
+import java.util.Vector;
+
+/*
+문제)
+- 기본 응용
+1. 빅터 names를 생성하여 배열 str의 내용을 저장하시오.
+2. 벡터 names에서 앤더슨 다음에 와이스를 추가하시오.
+3. 벡터 names에서 후라도를 삭제하고, 확인하시오.
+4. 벡터 names에서 네일을 고영표로 변경하시오.
+5. 벡터의 내용을 2가지의 for문으로 출력하시오.
+
+- 고급 응용
+1번 ~ 5번 문제를 대량의 데이터가 잇는 것으로 가정하고 문제를 해결하시오.
+*/
+
+
+public class VectorTest07 {
+	public static void main(String[] args) {
+		String[] str = {"폰세", "앤더슨", "네일", "후라도", "임찬규"};
+		
+		Vector names = new Vector();
+		
+		names.add("폰세");
+		names.add("앤더슨");
+		names.add("네일");
+		names.add("후라도");
+		names.add("임찬규");
+		
+		System.out.println(names);
+		
+		names.add(2, "와이스");
+		System.out.println(names);
+		
+		names.remove(4);
+		System.out.println(names);
+		
+		names.set(3, "고영표");
+		System.out.println(names);
+		
+		for(int i=0; i<names.size(); i++) {
+			System.out.println(i + " : " + names.get(i)+1);
+		}
+		
+		
+	}
+}

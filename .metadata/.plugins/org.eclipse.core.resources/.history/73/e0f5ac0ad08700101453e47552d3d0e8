@@ -1,0 +1,18 @@
+package test;
+
+import account.Account;
+
+public class ExceptionTest10 {
+	public static void main(String[] args) {
+		Account acc = new Account("123456", "이익준", 1000000);
+		
+		System.out.println(acc);
+		
+		// 출금
+		acc.withdraw(3000000);
+		System.out.println(acc);
+		
+		
+		// 입금
+	}
+}

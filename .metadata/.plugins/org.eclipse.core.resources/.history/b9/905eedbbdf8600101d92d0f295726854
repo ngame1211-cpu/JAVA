@@ -1,0 +1,16 @@
+package test;
+
+/*
+문제)
+1. Student 클래스를 완성하시오
+2. 키는 Student 객체, 값은 점수를 갖는 Hashmap인 map을 생성하시오
+3. 맵에 5명의 데이터를 저장하시오
+4. 키와 값에 대한 데이터의 중복을 확인하시오
+5.  
+*/
+
+public class HashMapTest04 {
+	public static void main(String[] args) {
+		
+	}
+}

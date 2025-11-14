@@ -1,0 +1,17 @@
+
+< Number 클래스 >
+- 추상 클래스
+- 기본형에 대한 클래스형을 자식으로 갖는 클래스
+- 자식 클래스: Byte, Short, Integer, Long, Float, Double 
+- 자식 클래스: BigInteger(long형의 범위보다 더 큰 수를 다룰 때 사용), 
+            BigDecimal(double형의 범위보다 더 큰 수를 다룰 때 사용) 
+
+★★★★★
+< Wrapper 클래스 >
+- 실제로 존재하는 클래스가 아님
+- 기본형에 대한 클래스형을 만들고, 이에 대한 통칭으로 얘기할 때 사용
+- Byte, Short, Integer, Long, Float, Double, Charater, Boolean의 7개 클래스의 통칭
+- 실제로 많이 사용되는 클래스: Integer, Long, Double
+- java.lang 패키지에 존재
+- 목적1: 자바는 객체의 세상이고, 객체의 세상에서 기본형을 객체형으로 바꾸어서 사용하기 위함.
+- 목적2: 문자열을 기본형으로 바꾸어서 사용하기 위함.

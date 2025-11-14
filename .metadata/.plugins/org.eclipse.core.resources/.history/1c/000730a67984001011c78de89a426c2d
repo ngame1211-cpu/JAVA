@@ -1,0 +1,16 @@
+package test;
+
+/*
+문제)
+1. Student 클래스를 완성하시오.
+2. Student 클래스를 담는 HashSet인 set을 생성하시오
+3. Student 클래스에 서로 다른 학생 데이터 5개를 저장하시오.
+4. 중복 데이터에 대한 허용 여부를 확인하시오.(학번, 이름, 학번과 이름
+5. 중복 데이터를 허용한다면, 이 문제를 해결하시오.
+6. set의 데이터를 4가지 방법으로 출력하시오.
+ */
+public class HashSetTest04 {
+	public static void main(String[] args) {
+		
+	}
+}

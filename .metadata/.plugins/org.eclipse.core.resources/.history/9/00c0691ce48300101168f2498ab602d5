@@ -1,0 +1,21 @@
+import java.util.LinkedList;
+import java.util.Queue;
+
+public class QueueTest01 {
+	public static void main(String[] args) {
+		Queue<Integer> q1 = new LinkedList<Integer>();
+		
+		// 데이터 추가
+		q1.offer(10);
+		q1.offer(20);
+		q1.offer(30);
+		System.out.println(q1);
+		
+		// 데이터를 꺼냄
+		while(!q1.isEmpty()) {
+			System.out.println(q1.poll()); // 데이터를 꺼내고 삭제
+		}
+		System.out.println(q1);
+		System.out.println("-------");
+	}
+}

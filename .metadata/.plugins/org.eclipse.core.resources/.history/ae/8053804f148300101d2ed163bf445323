@@ -1,0 +1,21 @@
+import java.util.ArrayList;
+
+public class ArrayListTest01 {
+	public static void main(String[] args) {
+		int[] scores = {95, 88, 75, 63, 52, 77, 47, 48, 93, 91};
+		
+		// 1. ArrayList 생성 및 추가 (순차적인 추가)
+		ArrayList<Integer> list = new ArrayList<Integer>();
+		
+		for(int i=0; i<scores.length; i++) {
+			list.add(scores[i]);
+		}
+		System.out.println(list);
+		
+		// 2. 52점인 값을 삭제
+		// list.remove(52); // 예외: 정수일 ㄸ는 인덱스를 통한 삭제만 가능
+		list.remove(4);
+		
+		
+	}
+}

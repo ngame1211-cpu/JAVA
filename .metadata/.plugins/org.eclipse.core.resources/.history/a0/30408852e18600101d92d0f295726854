@@ -1,0 +1,37 @@
+package test;
+
+import java.util.HashMap;
+
+/*
+문제)
+1. Student 클래스를 완성하시오
+2. 키는 Student 객체, 값은 점수를 갖는 Hashmap인 map을 생성하시오
+3. 맵에 5명의 데이터를 저장하시오
+4. 키와 값에 대한 데이터의 중복을 확인하시오
+5. 양석형 데이터를 삭제하시오
+6. 안정원의 점수를 82로 수정하시오
+7. 3가지 방법으로 출력하시오
+
+ < 데이터 >
+ 123456, 이익준, 95
+ 123457, 김준완, 88
+ 123458, 채송화, 77
+ 123459, 양석형, 85
+ 123460, 안정원, 66
+*/
+
+public class HashMapTest04 {
+	public static void main(String[] args) {
+		// 2. 키는 Student 객체, 값은 점수를 갖는 Hashmap인 map을 생성하시오
+		HashMap<Student, Integer> map = new HashMap<Student, Integer>();
+		
+		// 3. 맵에 5명의 데이터를 저장하시오
+		map.put(new Student(123456, "이익준"), 95);
+		map.put(new Student(123457, "김준완"), 88);
+		map.put(new Student(123458, "채송화"), 77);
+		map.put(new Student(123459, "양석형"), 85);
+		map.put(new Student(123460, "안정원"), 66);
+		System.out.println(map);
+		System.out.println("크기: " + map.size() );
+	}
+}

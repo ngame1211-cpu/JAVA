@@ -1,0 +1,7 @@
+import java.util.TreeSet;
+
+public class TreeSetTest05 {
+	public static void main(String[] args) {
+		TreeSet<Integer> set = new TreeSet<Integer>();
+	}
+}

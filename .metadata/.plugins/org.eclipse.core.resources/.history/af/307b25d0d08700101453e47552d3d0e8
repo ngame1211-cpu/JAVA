@@ -1,0 +1,30 @@
+package account;
+
+import java.text.DecimalFormat;
+
+public class Account {
+	private String no;
+	private String name;
+	private long balance;
+	DecimalFormat df = new DecimalFormat("#,###");
+	
+	public Account(String no, String name, long balance) {
+		this.no = no;
+		this.name = name;
+		this.balance = balance;
+	}
+	
+	// 입금
+	public void deposit(long money) {
+		balance += money;
+	}
+	
+	// 출금
+	public void withdraw(long money) {
+		balance -= money;
+	}
+	
+	public String toString() {
+		return String.format("[%s] %s | %s", no, name, balance, "#,###");
+	}
+}

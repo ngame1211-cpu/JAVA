@@ -1,0 +1,25 @@
+import java.util.NavigableSet;
+import java.util.TreeSet;
+
+public class TreeSetTest05 {
+	public static void main(String[] args) {
+		TreeSet<Integer> set = new TreeSet<Integer>();
+		
+		// 1. 데이터 추가 - 오름차순으로 정렬
+		// [58, 63, 76, 82, 97]
+		set.add(82);
+		set.add(63);
+		set.add(58);
+		set.add(97);
+		set.add(76);
+		System.out.println("오름차순 정렬: " + set);
+		
+		// 2. 내림차순 정렬
+		// NavigableSet<Integer> set2 = set.descendingSet();
+		TreeSet<Integer> set2 = (TreeSet<Integer>)set.descendingSet();
+		System.out.println("내림차순 정렬: " + set2);
+		
+		TreeSet<Integer> set3 = (TreeSet<Integer>)set2.descendingSet();
+		System.out.println("오름차순 정렬: " + set3);
+	}
+}

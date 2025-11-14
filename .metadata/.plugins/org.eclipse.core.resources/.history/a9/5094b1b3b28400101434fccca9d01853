@@ -1,0 +1,27 @@
+import java.util.HashMap;
+
+public class HashMapTest01 {
+	public static void main(String[] args) {
+		// 학생 데이터를 저장하는 맵
+		// 키: 학번(Integer), 값: 이름(String)
+		
+		// 1. 해시맵 생성
+		HashMap<Integer, String> map = new HashMap<Integer, String>();
+		
+		// 2. 데이터 추가 - 순서가 없음(인덱스가 없음)
+		map.put(123456, "이익준");
+		map.put(223344, "김준완");
+		map.put(556677, "채송화");
+		map.put(998877, "양석형");
+		map.put(111111, "안정원");
+		System.out.println(map);
+		System.out.println("크기:" + map.size());
+		
+		// 3-1. 중복 데이터 추가 - 키가 중복일 때
+		map.put(111111, "도재학");
+		System.out.println(map);
+		System.out.println("크기:" + map.size());
+		
+		// 3-2. 중복 데이터 추가 - 값이 중복일 때
+	}
+}

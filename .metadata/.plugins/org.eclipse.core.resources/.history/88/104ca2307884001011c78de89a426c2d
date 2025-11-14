@@ -1,0 +1,11 @@
+package student;
+
+public class Student {
+	private String sno;  // 학번
+	private String name; // 이름
+	
+	// 생성자
+	
+	// setter // getter
+	
+	// toSting()

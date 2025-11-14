@@ -1,0 +1,27 @@
+package test;
+
+import member.AdditionalMember;
+import member.Member;
+import member.SpecialMember;
+
+/*
+문제)
+1. 캐스팅에서 발생하는 예외와 원인을 확인하고, 예외를 처리하시오.
+2. 데이터 출력에서 발생하는 예외와 원인을 확인하고, 예외를 처리하시오. 
+*/
+
+public class ExceptionTest09 {
+	public static void main(String[] args) {
+		SpecialMember sm = new SpecialMember("123456", "이익준", "10% 할인 쿠폰");
+		AdditionalMember am = new AdditionalMember("124567", "김준완", 10000);
+		Member m = new Member("123458", "안정원");
+		SpecialMember sm2 = null;
+		
+		// 1. 캐스팅 
+		sm2 = (SpecialMember) m;
+		
+		// 2. 데이터 출력
+		// sm2 = (SpecialMember) am; // 예외가 아니라 에러
+		System.out.println(sm2.toString());
+	}
+}

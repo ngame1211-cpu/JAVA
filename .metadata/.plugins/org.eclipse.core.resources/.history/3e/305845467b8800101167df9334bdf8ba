@@ -1,0 +1,49 @@
+
+// 공유 기록판
+class SyncBoard {
+	private int tot = 0;
+	
+	public void add() {
+		int n = tot;
+		for(int i=0; i<10; i++) {
+			Thread.yield();
+		}
+		n += 10;
+		tot = n;
+		System.out.println(Thread.currentThread().getName() + " : " + tot);
+	}
+}
+
+// 일꾼 쓰레드
+class WorkerThread extends Thread {
+	private SyncBoard sb;
+	
+	public WorkerThread(String name, SyncBoard sb) {
+		super(name);
+		this.sb = sb;
+	}
+	
+	@Override
+	public void run() {
+		for(int i=0; i<10; i++) {
+			sb.add();
+		}
+	}
+	
+}
+
+public class ThreadTest05 {
+	public static void main(String[] args) {
+		SyncBoard sb = new SyncBoard();
+		
+		// 쓰레드 생성
+		WorkerThread wb1 = new WorkerThread("김연아", sb);
+		WorkerThread wb2 = new WorkerThread("박찬호", sb);
+		
+		// 쓰레드 시작
+		wb1.start();
+		wb2.start();
+		
+		
+	}
+}
